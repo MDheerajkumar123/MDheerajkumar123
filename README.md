@@ -43,16 +43,6 @@ Before QA, I was deep in AI/ML — deep learning, CNNs, medical imaging — duri
 
 <br>
 
-## 📊 GitHub Stats
-
-![Dheeraj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=MDheerajkumar123&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MDheerajkumar123&layout=compact&theme=tokyonight)
-
-<br>
-
----
-
-<br>
 
 ## 🚀 A Couple of Projects Worth a Look
 
