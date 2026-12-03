@@ -7,7 +7,7 @@
 
 I break payment flows before they break for real users.
 
-I'm a Manual Test Engineer working on Uber's risk and payments systems — fraud checks, payment methods, refunds. Every sprint I run through ~500 test cases, dig into edge cases with boundary value analysis and exploratory testing, and usually walk away with 5-6 bugs logged (2-3 of them the kind that would've hurt if they shipped).
+I'm a Manual Test Engineer working on Uber's risk and payments systems — fraud checks, payment methods, refunds. Every sprint I run through no.of test cases, dig into edge cases with boundary value analysis and exploratory testing, and usually walk away with 5-6 bugs logged (2-3 of them the kind that would've hurt if they shipped).
 
 Before QA, I was deep in AI/ML — deep learning, CNNs, medical imaging — during internships at NIT Puducherry. That background didn't disappear, it just changed shape. Testing is pattern-recognition and edge-case thinking under a different name, and I bring that lens to how I break things.
 
@@ -34,7 +34,6 @@ Before QA, I was deep in AI/ML — deep learning, CNNs, medical imaging — duri
 
 ![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Zephyr](https://img.shields.io/badge/Zephyr-000000?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
